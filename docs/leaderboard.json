@@ -447,31 +447,6 @@
     },
     {
       "rank": 18,
-      "participant": "35e3997c616dc53a",
-      "participant_id": "35e3997c616dc53a",
-      "groups": [],
-      "score": 0.879541,
-      "metrics": {
-        "score": 0.879541,
-        "score_task1": 1.072275,
-        "score_task2": 1.080529,
-        "score_task3": 0.96185,
-        "score_task4": 1.029604,
-        "score_task5": 0.854694,
-        "score_task6": 0.128605,
-        "score_task7": 1.407467,
-        "score_task8": 1.007046,
-        "score_task9": 0.971841,
-        "score_task10": 0.817399,
-        "score_task11": 1.026662,
-        "score_task12": 1.019823
-      },
-      "status": "succeeded",
-      "submission_id": "513f562053c3ec127cde6a9fec16fb90be309bdc1d0a77446a5e9953a4bb1926",
-      "submitted_at": "2026-11-26T17:08:02.158Z"
-    },
-    {
-      "rank": 19,
       "participant": "6a72bf9f0d0c01cf",
       "participant_id": "6a72bf9f0d0c01cf",
       "groups": [],
@@ -496,7 +471,7 @@
       "submitted_at": "2026-10-07T15:09:46.247Z"
     },
     {
-      "rank": 20,
+      "rank": 19,
       "participant": "5b82a83726e5bb6f",
       "participant_id": "5b82a83726e5bb6f",
       "groups": [],
@@ -521,7 +496,7 @@
       "submitted_at": "2026-11-18T06:35:44.490Z"
     },
     {
-      "rank": 21,
+      "rank": 20,
       "participant": "ff16a5bc594442eb",
       "participant_id": "ff16a5bc594442eb",
       "groups": [],
@@ -546,7 +521,7 @@
       "submitted_at": "2026-11-24T05:38:08.361Z"
     },
     {
-      "rank": 22,
+      "rank": 21,
       "participant": "c111b7c86320b1e1",
       "participant_id": "c111b7c86320b1e1",
       "groups": [],
@@ -569,8 +544,20 @@
       "status": "succeeded",
       "submission_id": "df15aefc19d5edef857ab6ae5047f9490ab55d3a50072069d9b66d45d4887b37",
       "submitted_at": "2026-10-07T01:24:05.018Z"
+    },
+    {
+      "rank": null,
+      "participant": "35e3997c616dc53a",
+      "participant_id": "35e3997c616dc53a",
+      "groups": [],
+      "score": null,
+      "metrics": {},
+      "status": "failed",
+      "submission_id": "5b17b6861a12e198e13ef64a0a30be3112f9570ba926e48cd46d5ef80193b843",
+      "submitted_at": "2026-11-28T15:47:38.248Z",
+      "logs": "Evaluation timed out or its lease was lost."
     }
   ],
-  "revision": 37,
-  "updated_at": "2026-11-28T03:58:01.771Z"
+  "revision": 38,
+  "updated_at": "2026-11-29T04:15:09.177Z"
 }
