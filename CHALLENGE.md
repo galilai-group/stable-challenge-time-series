@@ -106,3 +106,7 @@ the reference if the two ever disagree.
 [example_submission/model.onnx](example_submission/model.onnx) is a model that passes.
 
 Once model is ready submit your model at https://galilai-group.github.io/stable-challenge-time-series/ 
+
+## Final code submission
+
+Please submit the corresponding code for your final submission at https://forms.gle/B7eqz8aJDgr6K3i66 
