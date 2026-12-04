@@ -150,25 +150,25 @@
       "participant": "92ea9148a62c1e1b",
       "participant_id": "92ea9148a62c1e1b",
       "groups": [],
-      "score": 1.206478,
+      "score": 1.202566,
       "metrics": {
-        "score": 1.206478,
-        "score_task1": 1.008173,
-        "score_task2": 1.204948,
-        "score_task3": 1.316254,
-        "score_task4": 1.406932,
-        "score_task5": 1.05374,
-        "score_task6": 1.683946,
-        "score_task7": 1.377959,
-        "score_task8": 1.032751,
-        "score_task9": 1.060774,
-        "score_task10": 0.661699,
-        "score_task11": 1.219972,
-        "score_task12": 1.544107
+        "score": 1.202566,
+        "score_task1": 1.064708,
+        "score_task2": 1.229148,
+        "score_task3": 1.201514,
+        "score_task4": 1.537085,
+        "score_task5": 1.091188,
+        "score_task6": 1.570538,
+        "score_task7": 1.391815,
+        "score_task8": 1.051177,
+        "score_task9": 0.997286,
+        "score_task10": 0.648783,
+        "score_task11": 1.279606,
+        "score_task12": 1.491086
       },
       "status": "succeeded",
-      "submission_id": "a3cf53693b16ca40ad82a961ca4c252c8e3499ffece7615474f54d4912b5ad38",
-      "submitted_at": "2026-11-24T05:35:58.028Z"
+      "submission_id": "dbe315fa7e1af4f8c3583218fb45da84d0f77799b03f16e38c15fec6905c85ea",
+      "submitted_at": "2026-12-04T18:34:52.690Z"
     },
     {
       "rank": 7,
@@ -422,31 +422,6 @@
     },
     {
       "rank": 17,
-      "participant": "35e3997c616dc53a",
-      "participant_id": "35e3997c616dc53a",
-      "groups": [],
-      "score": 1.028182,
-      "metrics": {
-        "score": 1.028182,
-        "score_task1": 1.05847,
-        "score_task2": 1.153102,
-        "score_task3": 0.995622,
-        "score_task4": 1.230515,
-        "score_task5": 0.908929,
-        "score_task6": 0.553137,
-        "score_task7": 1.294337,
-        "score_task8": 0.996127,
-        "score_task9": 1.000745,
-        "score_task10": 0.93336,
-        "score_task11": 1.224141,
-        "score_task12": 2.061801
-      },
-      "status": "succeeded",
-      "submission_id": "5b17b6861a12e198e13ef64a0a30be3112f9570ba926e48cd46d5ef80193b843",
-      "submitted_at": "2026-11-28T15:47:38.248Z"
-    },
-    {
-      "rank": 18,
       "participant": "0b8178e9822b0272",
       "participant_id": "0b8178e9822b0272",
       "groups": [],
@@ -471,7 +446,7 @@
       "submitted_at": "2026-11-15T23:25:01.785Z"
     },
     {
-      "rank": 19,
+      "rank": 18,
       "participant": "5adb010a9d799a53",
       "participant_id": "5adb010a9d799a53",
       "groups": [],
@@ -496,7 +471,7 @@
       "submitted_at": "2026-11-22T02:52:47.315Z"
     },
     {
-      "rank": 20,
+      "rank": 19,
       "participant": "6a72bf9f0d0c01cf",
       "participant_id": "6a72bf9f0d0c01cf",
       "groups": [],
@@ -521,7 +496,7 @@
       "submitted_at": "2026-10-07T15:09:46.247Z"
     },
     {
-      "rank": 21,
+      "rank": 20,
       "participant": "5b82a83726e5bb6f",
       "participant_id": "5b82a83726e5bb6f",
       "groups": [],
@@ -546,7 +521,7 @@
       "submitted_at": "2026-11-18T06:35:44.490Z"
     },
     {
-      "rank": 22,
+      "rank": 21,
       "participant": "c111b7c86320b1e1",
       "participant_id": "c111b7c86320b1e1",
       "groups": [],
@@ -571,6 +546,6 @@
       "submitted_at": "2026-10-07T01:24:05.018Z"
     }
   ],
-  "revision": 46,
-  "updated_at": "2026-12-04T17:32:38.762Z"
+  "revision": 47,
+  "updated_at": "2026-12-04T19:50:36.859Z"
 }
