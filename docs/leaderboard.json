@@ -175,25 +175,25 @@
       "participant": "92ea9148a62c1e1b",
       "participant_id": "92ea9148a62c1e1b",
       "groups": [],
-      "score": 1.202566,
+      "score": 1.206478,
       "metrics": {
-        "score": 1.202566,
-        "score_task1": 1.064708,
-        "score_task2": 1.229148,
-        "score_task3": 1.201514,
-        "score_task4": 1.537085,
-        "score_task5": 1.091188,
-        "score_task6": 1.570538,
-        "score_task7": 1.391815,
-        "score_task8": 1.051177,
-        "score_task9": 0.997286,
-        "score_task10": 0.648783,
-        "score_task11": 1.279606,
-        "score_task12": 1.491086
+        "score": 1.206478,
+        "score_task1": 1.008173,
+        "score_task2": 1.204948,
+        "score_task3": 1.316254,
+        "score_task4": 1.406932,
+        "score_task5": 1.05374,
+        "score_task6": 1.683946,
+        "score_task7": 1.377959,
+        "score_task8": 1.032751,
+        "score_task9": 1.060774,
+        "score_task10": 0.661699,
+        "score_task11": 1.219972,
+        "score_task12": 1.544107
       },
       "status": "succeeded",
-      "submission_id": "dbe315fa7e1af4f8c3583218fb45da84d0f77799b03f16e38c15fec6905c85ea",
-      "submitted_at": "2026-12-04T18:34:52.690Z"
+      "submission_id": "682b25a6b850f3ece97639d95a289f0942d1af8c22b5e01aee7fbf84537e0f9f",
+      "submitted_at": "2026-12-05T18:30:52.222Z"
     },
     {
       "rank": 8,
@@ -247,6 +247,31 @@
     },
     {
       "rank": 10,
+      "participant": "35e3997c616dc53a",
+      "participant_id": "35e3997c616dc53a",
+      "groups": [],
+      "score": 1.195907,
+      "metrics": {
+        "score": 1.195907,
+        "score_task1": 1.115786,
+        "score_task2": 1.375372,
+        "score_task3": 1.573717,
+        "score_task4": 1.837451,
+        "score_task5": 0.980403,
+        "score_task6": 0.953762,
+        "score_task7": 1.396952,
+        "score_task8": 1.152405,
+        "score_task9": 1.079796,
+        "score_task10": 0.846387,
+        "score_task11": 1.285472,
+        "score_task12": 1.982967
+      },
+      "status": "succeeded",
+      "submission_id": "09ae2ccf2dcc1b2ee91ad65ddae2e783450ba07e757a55546a37309369052782",
+      "submitted_at": "2026-12-05T20:15:42.860Z"
+    },
+    {
+      "rank": 11,
       "participant": "ead681459a436f51",
       "participant_id": "ead681459a436f51",
       "groups": [],
@@ -271,7 +296,7 @@
       "submitted_at": "2026-12-04T23:14:12.881Z"
     },
     {
-      "rank": 11,
+      "rank": 12,
       "participant": "eb22af5397abfb29",
       "participant_id": "eb22af5397abfb29",
       "groups": [],
@@ -296,7 +321,7 @@
       "submitted_at": "2026-11-23T03:10:09.141Z"
     },
     {
-      "rank": 12,
+      "rank": 13,
       "participant": "c2ae36dbbc41b922",
       "participant_id": "c2ae36dbbc41b922",
       "groups": [],
@@ -321,7 +346,7 @@
       "submitted_at": "2026-11-21T05:49:08.770Z"
     },
     {
-      "rank": 13,
+      "rank": 14,
       "participant": "68f6c6df30f6070f",
       "participant_id": "68f6c6df30f6070f",
       "groups": [],
@@ -344,31 +369,6 @@
       "status": "succeeded",
       "submission_id": "e5aaf184424893c081a43a8369315b01bf99d9fd969f61f3da525fea0ca5d190",
       "submitted_at": "2026-11-28T02:51:29.288Z"
-    },
-    {
-      "rank": 14,
-      "participant": "35e3997c616dc53a",
-      "participant_id": "35e3997c616dc53a",
-      "groups": [],
-      "score": 1.157872,
-      "metrics": {
-        "score": 1.157872,
-        "score_task1": 1.054005,
-        "score_task2": 1.29723,
-        "score_task3": 1.056933,
-        "score_task4": 1.503997,
-        "score_task5": 0.922975,
-        "score_task6": 1.145562,
-        "score_task7": 1.368655,
-        "score_task8": 1.153543,
-        "score_task9": 0.999015,
-        "score_task10": 0.917313,
-        "score_task11": 1.311341,
-        "score_task12": 1.962521
-      },
-      "status": "succeeded",
-      "submission_id": "a287fddd8f169f3afb6f179966e4d8d05eca0a41001ce83ce1ef3245c2678ab5",
-      "submitted_at": "2026-12-05T09:27:15.710Z"
     },
     {
       "rank": 15,
@@ -571,6 +571,6 @@
       "submitted_at": "2026-10-07T01:24:05.018Z"
     }
   ],
-  "revision": 53,
-  "updated_at": "2026-12-05T14:02:30.094Z"
+  "revision": 54,
+  "updated_at": "2026-12-06T04:35:53.182Z"
 }
