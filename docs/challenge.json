@@ -7,7 +7,7 @@
   "evaluator_version": "eval-6f01436118711eefcdcd68b7c73cbcc6-35d7e8ed",
   "closes_at": null,
   "anonymous": true,
-  "accepting_submissions": true,
+  "accepting_submissions": false,
   "max_bytes": 20971520,
   "daily_limit": 100,
   "repository": "galilai-group/stable-challenge-time-series",
